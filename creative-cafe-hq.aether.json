@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "name": "Lofi Chill for Inspiration · HQ",
+  "width": 1600,
+  "height": 900,
+  "fps": 24,
+  "duration": 360.0,
+  "background": "#07080c",
+  "backgroundTop": "#12141a",
+  "vignette": true,
+  "audio": "/Users/nachovinilo/github-repos/aether/data/media/lofi.mp3",
+  "layers": [
+    {
+      "id": "d9700753",
+      "name": "Subscribe · 10 s",
+      "type": "image",
+      "in": 175,
+      "out": 185,
+      "visible": true,
+      "locked": false,
+      "blend": "normal",
+      "transform": {
+        "x": 800.0,
+        "y": 450.0,
+        "scaleX": 100.0,
+        "scaleY": 100.0,
+        "rotation": 0.0,
+        "opacity": 100.0,
+        "anchorX": 0.0,
+        "anchorY": 0.0
+      },
+      "effects": [],
+      "image": {
+        "path": "/Users/nachovinilo/github-repos/aether/data/media/subscribe-cozy/subscribe-cozy-10s.webp",
+        "width": 1600.0,
+        "height": 900.0
+      }
+    },
+    {
+      "id": "9c981f0c",
+      "name": "Lofi Chill",
+      "type": "text",
+      "in": 0.0,
+      "out": 360.0,
+      "visible": true,
+      "locked": false,
+      "blend": "normal",
+      "transform": {
+        "x": 83.33333333333334,
+        "y": 748.3333333333334,
+        "scaleX": 100.0,
+        "scaleY": 100.0,
+        "rotation": 0.0,
+        "opacity": 100.0,
+        "anchorX": 0.0,
+        "anchorY": 0.0
+      },
+      "effects": [],
+      "motion": {
+        "preset": "slide_up",
+        "duration": 1.6,
+        "delay": 0.3
+      },
+      "text": {
+        "content": "Lofi Chill",
+        "size": 60.0,
+        "weight": 800,
+        "tracking": 0.0,
+        "fill": "#fff2d5",
+        "align": "left",
+        "font": "sans"
+      }
+    },
+    {
+      "id": "ffafb69b",
+      "name": "for Inspiration",
+      "type": "text",
+      "in": 0.0,
+      "out": 360.0,
+      "visible": true,
+      "locked": false,
+      "blend": "normal",
+      "transform": {
+        "x": 86.66666666666667,
+        "y": 805.0,
+        "scaleX": 100.0,
+        "scaleY": 100.0,
+        "rotation": 0.0,
+        "opacity": 100.0,
+        "anchorX": 0.0,
+        "anchorY": 0.0
+      },
+      "effects": [],
+      "motion": {
+        "preset": "letters",
+        "duration": 1.8,
+        "delay": 0.8
+      },
+      "text": {
+        "content": "for Inspiration",
+        "size": 33.333333333333336,
+        "weight": 400,
+        "tracking": 1.6666666666666667,
+        "fill": "#e8cf9e",
+        "align": "left",
+        "font": "sans"
+      }
+    },
+    {
+      "id": "b5fb8259",
+      "name": "Fondo del título",
+      "type": "shape",
+      "in": 0.0,
+      "out": 360.0,
+      "visible": true,
+      "locked": false,
+      "blend": "normal",
+      "transform": {
+        "x": 356.6666666666667,
+        "y": 775.0,
+        "scaleX": 100.0,
+        "scaleY": 100.0,
+        "rotation": 0.0,
+        "opacity": 82.0,
+        "anchorX": 0.0,
+        "anchorY": 0.0
+      },
+      "effects": [],
+      "motion": {
+        "preset": "fade",
+        "duration": 1.2,
+        "delay": 0.1
+      },
+      "shape": {
+        "kind": "rect",
+        "width": 633.3333333333334,
+        "height": 170.0,
+        "fill": "#211a13",
+        "stroke": "none",
+        "strokeWidth": 0.0,
+        "radius": 20.0
+      }
+    },
+    {
+      "id": "c6c6649a",
+      "name": "Escena HQ · Teclado y parpadeo",
+      "type": "image",
+      "in": 0.0,
+      "out": 360.0,
+      "visible": true,
+      "locked": false,
+      "blend": "normal",
+      "transform": {
+        "x": 800.0,
+        "y": 450.0,
+        "scaleX": 100.0,
+        "scaleY": 100.0,
+        "rotation": 0.0,
+        "opacity": 100.0,
+        "anchorX": 0.0,
+        "anchorY": 0.0
+      },
+      "effects": [],
+      "motion": {
+        "preset": "none",
+        "duration": 1.2,
+        "delay": 0
+      },
+      "image": {
+        "path": "/Users/nachovinilo/github-repos/aether/data/media/creative-cafe-hq/creative-cafe-hq.webp",
+        "width": 1600.0,
+        "height": 900.0
+      }
+    }
+  ]
+}

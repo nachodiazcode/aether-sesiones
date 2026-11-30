@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "name": "Lofi Chill for Inspiration",
+  "width": 960,
+  "height": 540,
+  "fps": 24,
+  "duration": 360.0,
+  "background": "#07080c",
+  "backgroundTop": "#12141a",
+  "vignette": true,
+  "audio": "/Users/nachovinilo/github-repos/aether/data/media/lofi.mp3",
+  "layers": [
+    {
+      "id": "9c981f0c",
+      "name": "Lofi Chill",
+      "type": "text",
+      "in": 0.0,
+      "out": 360.0,
+      "visible": true,
+      "locked": false,
+      "blend": "normal",
+      "transform": {
+        "x": 50.0,
+        "y": 449.0,
+        "scaleX": 100.0,
+        "scaleY": 100.0,
+        "rotation": 0.0,
+        "opacity": 100.0,
+        "anchorX": 0.0,
+        "anchorY": 0.0
+      },
+      "effects": [],
+      "motion": {
+        "preset": "slide_up",
+        "duration": 1.6,
+        "delay": 0.3
+      },
+      "text": {
+        "content": "Lofi Chill",
+        "size": 36.0,
+        "weight": 800,
+        "tracking": 0.0,
+        "fill": "#fff2d5",
+        "align": "left",
+        "font": "sans"
+      }
+    },
+    {
+      "id": "ffafb69b",
+      "name": "for Inspiration",
+      "type": "text",
+      "in": 0.0,
+      "out": 360.0,
+      "visible": true,
+      "locked": false,
+      "blend": "normal",
+      "transform": {
+        "x": 52.0,
+        "y": 483.0,
+        "scaleX": 100.0,
+        "scaleY": 100.0,
+        "rotation": 0.0,
+        "opacity": 100.0,
+        "anchorX": 0.0,
+        "anchorY": 0.0
+      },
+      "effects": [],
+      "motion": {
+        "preset": "letters",
+        "duration": 1.8,
+        "delay": 0.8
+      },
+      "text": {
+        "content": "for Inspiration",
+        "size": 20.0,
+        "weight": 400,
+        "tracking": 1.0,
+        "fill": "#e8cf9e",
+        "align": "left",
+        "font": "sans"
+      }
+    },
+    {
+      "id": "b5fb8259",
+      "name": "Fondo del título",
+      "type": "shape",
+      "in": 0.0,
+      "out": 360.0,
+      "visible": true,
+      "locked": false,
+      "blend": "normal",
+      "transform": {
+        "x": 214.0,
+        "y": 465.0,
+        "scaleX": 100.0,
+        "scaleY": 100.0,
+        "rotation": 0.0,
+        "opacity": 82.0,
+        "anchorX": 0.0,
+        "anchorY": 0.0
+      },
+      "effects": [],
+      "motion": {
+        "preset": "fade",
+        "duration": 1.2,
+        "delay": 0.1
+      },
+      "shape": {
+        "kind": "rect",
+        "width": 380.0,
+        "height": 102.0,
+        "fill": "#211a13",
+        "stroke": "none",
+        "strokeWidth": 0.0,
+        "radius": 12.0
+      }
+    },
+    {
+      "id": "c6c6649a",
+      "name": "Chica · teclado animado",
+      "type": "image",
+      "in": 0.0,
+      "out": 360.0,
+      "visible": true,
+      "locked": false,
+      "blend": "normal",
+      "transform": {
+        "x": 480.0,
+        "y": 270.0,
+        "scaleX": 100.0,
+        "scaleY": 100.0,
+        "rotation": 0.0,
+        "opacity": 100.0,
+        "anchorX": 0.0,
+        "anchorY": 0.0
+      },
+      "effects": [],
+      "motion": {
+        "preset": "none",
+        "duration": 1.2,
+        "delay": 0
+      },
+      "image": {
+        "path": "/Users/nachovinilo/github-repos/aether/data/media/lofi-chica-escribiendo.gif",
+        "width": 960.0,
+        "height": 540.0
+      }
+    }
+  ]
+}
